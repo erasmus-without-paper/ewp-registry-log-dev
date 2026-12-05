@@ -1,0 +1,70 @@
+<manifest
+    xmlns="https://github.com/erasmus-without-paper/ewp-specs-api-discovery/tree/stable-v6"
+    xmlns:ewp="https://github.com/erasmus-without-paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd"
+    xmlns:sec="https://github.com/erasmus-without-paper/ewp-specs-sec-intro/tree/stable-v2"
+    xmlns:r="https://github.com/erasmus-without-paper/ewp-specs-api-registry/tree/stable-v1"
+    xmlns:xml="http://www.w3.org/XML/1998/namespace"
+>
+    <host>
+        <ewp:admin-email>arkadiusz.berus@pwr.edu.pl</ewp:admin-email>
+        <ewp:admin-provider>MUCI (USOS IRK)</ewp:admin-provider>
+        <ewp:admin-notes>Application version: 1.22.6 (89b92d3b) :: 2026-11-17</ewp:admin-notes>
+        <r:apis-implemented>
+            <discovery xmlns="https://github.com/erasmus-without-paper/ewp-specs-api-discovery/blob/stable-v6/manifest-entry.xsd" version="6.0.0">
+                <url>https://irk.usos-dev.pwr.edu.pl/ewp/manifest/</url>
+            </discovery>
+            <echo xmlns="https://github.com/erasmus-without-paper/ewp-specs-api-echo/blob/stable-v2/manifest-entry.xsd" version="2.0.1">
+                <http-security>
+    <client-auth-methods xmlns="https://github.com/erasmus-without-paper/ewp-specs-sec-intro/tree/stable-v2">
+        <httpsig xmlns="https://github.com/erasmus-without-paper/ewp-specs-sec-cliauth-httpsig/tree/stable-v1"/>
+    </client-auth-methods>
+    <server-auth-methods xmlns="https://github.com/erasmus-without-paper/ewp-specs-sec-intro/tree/stable-v2">
+        <tlscert xmlns="https://github.com/erasmus-without-paper/ewp-specs-sec-srvauth-tlscert/tree/stable-v1"/>
+        <httpsig xmlns="https://github.com/erasmus-without-paper/ewp-specs-sec-srvauth-httpsig/tree/stable-v1"/>
+    </server-auth-methods>
+</http-security>
+                <url>https://irk.usos-dev.pwr.edu.pl/ewp/echo/</url>
+            </echo>
+            <omobility-la-cnr xmlns="https://github.com/erasmus-without-paper/ewp-specs-api-omobility-la-cnr/blob/stable-v1/manifest-entry.xsd" version="1.1.0">
+                <http-security>
+    <client-auth-methods xmlns="https://github.com/erasmus-without-paper/ewp-specs-sec-intro/tree/stable-v2">
+        <httpsig xmlns="https://github.com/erasmus-without-paper/ewp-specs-sec-cliauth-httpsig/tree/stable-v1"/>
+    </client-auth-methods>
+    <server-auth-methods xmlns="https://github.com/erasmus-without-paper/ewp-specs-sec-intro/tree/stable-v2">
+        <tlscert xmlns="https://github.com/erasmus-without-paper/ewp-specs-sec-srvauth-tlscert/tree/stable-v1"/>
+        <httpsig xmlns="https://github.com/erasmus-without-paper/ewp-specs-sec-srvauth-httpsig/tree/stable-v1"/>
+    </server-auth-methods>
+</http-security>
+                <url>https://irk.usos-dev.pwr.edu.pl/ewp/la/cnr/</url>
+                <stats-url>https://irk.usos-dev.pwr.edu.pl/ewp/la/cnr/stats/</stats-url>
+                <max-omobility-ids>100</max-omobility-ids>
+            </omobility-la-cnr>
+        </r:apis-implemented>
+        <institutions-covered>
+            <hei xmlns="https://github.com/erasmus-without-paper/ewp-specs-api-registry/tree/stable-v1" id="pwr.edu.pl">
+                <other-id type="erasmus">PL WROCLAW02</other-id>
+                <other-id type="pic">999845931</other-id>
+                <name xml:lang="pl">Politechnika Wrocławska</name>
+                <name xml:lang="en">Wroclaw University of Science and Technology</name>
+            </hei>
+        </institutions-covered>
+        <client-credentials-in-use>
+            <rsa-public-key>MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuAOvqKRxON59qnlwxPBl
+Ist4bjlnxUes5cTUN3pdThNzowUxqpLBnTmMX08pS2S+modJRIOdyPDnapg+kgEL
+eX3VKwL95xipxfSsLpBna/2cCNCu4fJIbPYYn++R8f0zEYUxWCHt4GHY96D8l0dl
+FDh30TUyaaI/8dlO3S4XznMwLar/8RQW2i5PtQ21vt4KVA3udXGN1RmyusjCDlLi
+Jrg2tYckPeOPkdQIagmU9CJP00hJkkX/cSLgggjBPJ65vA9nP22HNqEGnkryvfU+
+SuIIP6RocHrg3JCuCjYxkE32K0geURO9tbxcHDMbqqQ/lusUoOXlGAnwjvjEBBNi
+yQIDAQAB</rsa-public-key>
+        </client-credentials-in-use>
+        <server-credentials-in-use>
+            <rsa-public-key>MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuAOvqKRxON59qnlwxPBl
+Ist4bjlnxUes5cTUN3pdThNzowUxqpLBnTmMX08pS2S+modJRIOdyPDnapg+kgEL
+eX3VKwL95xipxfSsLpBna/2cCNCu4fJIbPYYn++R8f0zEYUxWCHt4GHY96D8l0dl
+FDh30TUyaaI/8dlO3S4XznMwLar/8RQW2i5PtQ21vt4KVA3udXGN1RmyusjCDlLi
+Jrg2tYckPeOPkdQIagmU9CJP00hJkkX/cSLgggjBPJ65vA9nP22HNqEGnkryvfU+
+SuIIP6RocHrg3JCuCjYxkE32K0geURO9tbxcHDMbqqQ/lusUoOXlGAnwjvjEBBNi
+yQIDAQAB</rsa-public-key>
+        </server-credentials-in-use>
+    </host>
+</manifest>
