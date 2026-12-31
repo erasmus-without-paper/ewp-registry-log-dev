@@ -4,6 +4,7 @@
     xmlns:e2="https://github.com/erasmus-without-paper/ewp-specs-api-echo/blob/stable-v2/manifest-entry.xsd"
     xmlns:ewp="https://github.com/erasmus-without-paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd"
     xmlns:in2="https://github.com/erasmus-without-paper/ewp-specs-api-institutions/blob/stable-v2/manifest-entry.xsd"
+    xmlns:las1="https://github.com/erasmus-without-paper/ewp-specs-api-omobility-las/blob/stable-v1/manifest-entry.xsd"
     xmlns:r="https://github.com/erasmus-without-paper/ewp-specs-api-registry/tree/stable-v1"
     xmlns:sec="https://github.com/erasmus-without-paper/ewp-specs-sec-intro/tree/stable-v2"
 >
@@ -39,6 +40,21 @@
                 <in2:url>https://test.pim-plattform.de/ewp/test.pim-plattform.de/institutions</in2:url>
                 <in2:max-hei-ids>1</in2:max-hei-ids>
             </in2:institutions>
+            <las1:omobility-las version="1.2.0">
+                <las1:http-security>
+                    <sec:client-auth-methods>
+                        <httpsig xmlns="https://github.com/erasmus-without-paper/ewp-specs-sec-cliauth-httpsig/tree/stable-v1"/>
+                    </sec:client-auth-methods>
+                    <sec:server-auth-methods>
+                        <tlscert xmlns="https://github.com/erasmus-without-paper/ewp-specs-sec-srvauth-tlscert/tree/stable-v1"/>
+                        <httpsig xmlns="https://github.com/erasmus-without-paper/ewp-specs-sec-srvauth-httpsig/tree/stable-v1"/>
+                    </sec:server-auth-methods>
+                </las1:http-security>
+                <las1:get-url>https://test.pim-plattform.de/ewp/test.pim-plattform.de/las/get</las1:get-url>
+                <las1:index-url>https://test.pim-plattform.de/ewp/test.pim-plattform.de/las/index</las1:index-url>
+                <las1:update-url>https://test.pim-plattform.de/ewp/test.pim-plattform.de/las/update</las1:update-url>
+                <las1:max-omobility-ids>10</las1:max-omobility-ids>
+            </las1:omobility-las>
         </r:apis-implemented>
         <mf:institutions-covered>
             <r:hei id="test.pim-plattform.de">

@@ -123220,6 +123220,24 @@
                 <in2:url>https://test.pim-plattform.de/ewp/test.pim-plattform.de/institutions</in2:url>
                 <in2:max-hei-ids>1</in2:max-hei-ids>
             </in2:institutions>
+            <oml1:omobility-las
+                xmlns:oml1="https://github.com/erasmus-without-paper/ewp-specs-api-omobility-las/blob/stable-v1/manifest-entry.xsd"
+                version="1.2.0"
+            >
+                <oml1:http-security>
+                    <sec:client-auth-methods>
+                        <sec-A2:httpsig/>
+                    </sec:client-auth-methods>
+                    <sec:server-auth-methods>
+                        <sec-B1:tlscert/>
+                        <sec-B2:httpsig/>
+                    </sec:server-auth-methods>
+                </oml1:http-security>
+                <oml1:get-url>https://test.pim-plattform.de/ewp/test.pim-plattform.de/las/get</oml1:get-url>
+                <oml1:index-url>https://test.pim-plattform.de/ewp/test.pim-plattform.de/las/index</oml1:index-url>
+                <oml1:update-url>https://test.pim-plattform.de/ewp/test.pim-plattform.de/las/update</oml1:update-url>
+                <oml1:max-omobility-ids>10</oml1:max-omobility-ids>
+            </oml1:omobility-las>
         </apis-implemented>
         <institutions-covered>
             <hei-id>test.pim-plattform.de</hei-id>
